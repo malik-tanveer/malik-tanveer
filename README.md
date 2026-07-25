@@ -1,41 +1,57 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Tanveer&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Full%20Stack%20Dev%20(MERN)&descSize=22&descColor=FFFFFF&descAlignY=65" width="100%"/>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=blur&height=280&color=0:0F2027,50:6A11CB,100:2575FC&text=Tanveer&fontSize=65&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Enthusiast%20%7C%20Data%20Science%20Learner&descSize=22&descColor=FFFFFF&descAlignY=62" width="100%" />
+</p>
 
-<img src="https://i.pinimg.com/originals/62/12/48/6212485181ca055f760855d98d3ee4bc.gif" alt="Banner" width="100%" />
+## 👨‍💻 About Me
 
-## About Me
+Hi, I'm **Tanveer**, a **Software Engineering Student** and **Full Stack Developer** passionate about building modern, scalable, and user-friendly web applications. I enjoy solving real-world problems through technology and continuously improving my skills by working on practical projects.
 
-Hi, I'm **Tanveer**, a passionate **Full Stack Developer** focused on building modern, scalable, and user-friendly web applications.
+I have experience in **Full Stack Web Development** using the **MERN Stack**, **React.js**, **Next.js**, **Vue.js**, and **PHP**. I enjoy developing responsive user interfaces, building secure backend APIs, integrating databases, and creating efficient web applications with clean and maintainable code.
 
-I primarily work with **JavaScript** and **TypeScript**, developing full-stack applications using the MERN ecosystem. I enjoy building responsive frontends, efficient backend APIs, and delivering seamless user experiences.
+Alongside web development, I'm actively learning **Python**, **Data Science**, **Artificial Intelligence**, and **Machine Learning**. I'm gaining hands-on experience with **Python**, **NumPy**, **Pandas**, **Matplotlib**, **Seaborn**, **Streamlit**, and **Scikit-learn**, while exploring **Data Cleaning**, **Exploratory Data Analysis (EDA)**, **Data Visualization**, and the fundamentals of Machine Learning.
 
-Alongside web development, I'm actively learning **Artificial Intelligence** and **Data Science**. Currently, I'm exploring **Python**, **NumPy**, **Pandas* and the fundamentals of machine learning through hands-on projects and consistent practice.
+I'm also learning **Java** and **Android Development** using **Android Studio** to broaden my software development knowledge across different platforms.
 
-I'm also interested in creating interactive web experiences with modern animations, clean UI/UX, and 3D technologies
+I'm passionate about continuous learning, contributing to open-source projects, and building innovative solutions that combine **Web Development**, **Data Science**, and **Artificial Intelligence**.
 
-## 💻 Tech Stack
+## 🚀 Tech Stack
 
-### Main Stack
+### 🌐 Full Stack Development
+- MERN Stack
+- React.js
 - Next.js
-- React
-- Node.js
-- Express.js
-- MongoDB
-- Tailwind CSS
-- TypeScript
-
-### Also Working With
-- GSAP
-- Three.js
-- Firebase
-- Supabase
-- PostgreSQL
-- Docker
-- Git & GitHub
-
-### Currently Learning
-- Java
-- Python
+- Vue.js
 - PHP
+- REST APIs
+
+### 🐍 Currently Learning
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Streamlit
+- Scikit-learn
+- Data Cleaning
+- Exploratory Data Analysis (EDA)
+- Machine Learning
+- Artificial Intelligence
+- Java
+- Android Studio
+
+### 💻 Programming Languages
+- JavaScript
+- TypeScript
+- PHP
+- Python *(Learning)*
+- Java *(Learning)*
+
+### 🛠️ Tools & Technologies
+- Git & GitHub
+- VS Code
+- Firebase
+- MongoDB
+- MySQL
 
 ## What I'm Working On
 
@@ -44,57 +60,88 @@ I'm also interested in creating interactive web experiences with modern animatio
 - Exploring NumPy, Pandas and Machine Learning
 - Improving problem-solving and software architecture
 - Creating interactive web experiences with animations and 3D
-## 🛠️ Languages & Tools
+
+  ## 🛠️ Languages & Tools
 
 <div align="center">
 
 ### 💻 Programming Languages
-<img src="https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white" />
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,python,java,php,cpp,c,cs" />
+</p>
 
 ---
 
-### 🎨 Frontend Development
-<img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" />
-<img src="https://img.shields.io/badge/next.js-black?style=for-the-badge&logo=next.js&logoColor=white" />
-<img src="https://img.shields.io/badge/tailwindcss-%2306B6D4.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-<img src="https://img.shields.io/badge/three.js-black?style=for-the-badge&logo=three.js&logoColor=white" />
-<img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black" />
-<img src="https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white" />
-<img src="https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white" />
-<img src="https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vue.js&logoColor=%234FC08D" />
+### 🌐 Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,vue,tailwind,bootstrap,vite" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white"/>
+</p>
 
 ---
 
-### ⚙️ Backend & Database
-<img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" />
-<img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/mongodb-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/supabase-%233ECF8E.svg?style=for-the-badge&logo=supabase&logoColor=white" />
+### ⚙️ Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,php,dotnet" />
+</p>
 
 ---
 
-### 🤖 AI & Data Science
-<img src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/jupyter-%23F37626.svg?style=for-the-badge&logo=jupyter&logoColor=white" />
+### 🗄️ Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase,supabase" />
+</p>
 
 ---
 
-### 🛠️ Tools
-<img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white" />
-<img src="https://img.shields.io/badge/postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-<img src="https://img.shields.io/badge/firebase-%23FFCA28.svg?style=for-the-badge&logo=firebase&logoColor=black" />
-<img src="https://img.shields.io/badge/vscode-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
+### 🤖 AI, Data Science & Machine Learning *(Learning)*
+<p>
+  <img src="https://skillicons.dev/icons?i=python" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+</p>
+
+---
+
+### 📱 Mobile Development *(Learning)*
+<p>
+  <img src="https://skillicons.dev/icons?i=androidstudio" />
+</p>
+
+---
+
+### 🔧 Development Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel,figma,npm" />
+</p>
+
+---
+
+### ☁️ Currently Exploring
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,bash" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Data%20Cleaning-4CAF50?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/EDA-673AB7?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Machine%20Learning-FF9800?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-8A2BE2?style=for-the-badge"/>
+</p>
 
 </div>
 
