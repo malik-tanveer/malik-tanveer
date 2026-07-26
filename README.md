@@ -179,7 +179,7 @@ I'm also learning **Java** and **Android Development** while continuously improv
 <div align="center">
   
 <p>
-⭐ From <b>Tanveer</b> | ❤️ Open Source | 🚀 Always Learning
+From <b>Tanveer</b> | Open Source | Always Learning
 
 </div>
 </p>
