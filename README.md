@@ -64,29 +64,29 @@ I'm passionate about continuous learning, contributing to open-source projects, 
   ## 🛠️ Languages & Tools
 
 <div align="center">
+<div align="center">
+
+## 💻 Tech Stack
 
 ### 💻 Programming Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,python,java,php,cpp,c,cs" />
+  <img src="https://skillicons.dev/icons?i=js,ts,python,java,php" />
 </p>
 
 ---
 
 ### 🌐 Frontend Development
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,vue,tailwind,bootstrap,vite" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,angular,vue,vuetify,tailwind,bootstrap,vite" />
+  <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white"/>
 </p>
 
 ---
 
 ### ⚙️ Backend Development
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,php,dotnet" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,php" />
 </p>
 
 ---
@@ -98,121 +98,56 @@ I'm passionate about continuous learning, contributing to open-source projects, 
 
 ---
 
-### 🤖 AI, Data Science & Machine Learning *(Learning)*
+### 🤖 AI & Machine Learning (Learning)
 <p>
   <img src="https://skillicons.dev/icons?i=python" />
-</p>
 
 <p>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-</p>
-
----
-
-### 📱 Mobile Development *(Learning)*
-<p>
-  <img src="https://skillicons.dev/icons?i=androidstudio" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
 </p>
 
 ---
 
-### 🔧 Development Tools
+### ☁️ Cloud & Deployment
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel,figma,npm" />
+  <img src="https://skillicons.dev/icons?i=docker,vercel,firebase,supabase" />
 </p>
 
 ---
 
-### ☁️ Currently Exploring
+### 🛠️ Development Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,bash" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,npm" />
 </p>
 
+---
+
+### 🌱 Currently Learning
+
 <p>
-  <img src="https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Data%20Cleaning-4CAF50?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/EDA-673AB7?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Machine%20Learning-FF9800?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Artificial%20Intelligence-8A2BE2?style=for-the-badge"/>
 </p>
 
 </div>
 
-## GitHub Stats
+---
+## 📊 GitHub Analytics
 
 <div align="center">
 
 <a href="https://github.com/malik-tanveer">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=malik-tanveer&show_icons=true&theme=radical&border_radius=12" />
+<img height="170em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=malik-tanveer&show_icons=true&theme=radical&include_all_commits=true&count_private=true&border_radius=12"/>
 </a>
 
 <a href="https://github.com/malik-tanveer">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=malik-tanveer&layout=compact&langs_count=8&theme=radical&border_radius=12" />
-</a>
-
-</div>
-
----
-
-## Streak Stats
-
-<div>
-<p>
-  <a href="https://github.com/malik-tanveer">
-    
-  <img src="https://streak-stats.demolab.com/?user=malik-tanveer&theme=radical&hide_border=true&cache_seconds=86400" alt="malik-tanveer's GitHub Streak" width="49%" />
-  </a>
-</p>
-
-</div>
-
----
-
-## Activity Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=malik-tanveer&theme=radical&radius=10" width="95%" />
-
-</div>
-
----
-
-## GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=malik-tanveer&theme=radical&no-frame=false&no-bg=true&margin-w=4" />
-
-</div>
-
----
-
-##  Connect With Me
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/malik-tanveer-8bbaa13b2" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="https://github.com/malik-tanveer" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://tanveer-49ddc.web.app/" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-
-<a href="mailto:mtanveerdev.33@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<img height="170em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=malik-tanveer&layout=compact&langs_count=10&theme=radical&border_radius=12"/>
 </a>
 
 </div>
@@ -221,9 +156,121 @@ I'm passionate about continuous learning, contributing to open-source projects, 
 
 <div align="center">
 
- **Open to Collaboration** • **Open Source** •  **Freelance Projects**
-
-**Email:** `mtanveerdev.33@gmail.com`
+<img width="75%" src="https://streak-stats.demolab.com/?user=malik-tanveer&theme=radical&hide_border=true"/>
 
 </div>
 
+<br>
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=malik-tanveer&theme=radical&radius=12"/>
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img src="https://trophy.ryglcloud.net/?username=malik-tanveer&theme=radical&no-frame=true&no-bg=true&margin-w=8&margin-h=8"/>
+
+</div>
+
+---
+
+## 📅 Contribution Calendar
+
+<div align="center">
+
+<img width="100%" src="https://ghchart.rshah.org/malik-tanveer"/>
+
+</div>
+
+---
+
+## ⭐ Featured Repositories
+
+<div align="center">
+
+<a href="https://github.com/malik-tanveer/REPO_NAME_1">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=malik-tanveer&repo=REPO_NAME_1&theme=radical&hide_border=true"/>
+</a>
+
+<a href="https://github.com/malik-tanveer/REPO_NAME_2">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=malik-tanveer&repo=REPO_NAME_2&theme=radical&hide_border=true"/>
+</a>
+
+<a href="https://github.com/malik-tanveer/REPO_NAME_3">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=malik-tanveer&repo=REPO_NAME_3&theme=radical&hide_border=true"/>
+</a>
+
+<a href="https://github.com/malik-tanveer/REPO_NAME_4">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=malik-tanveer&repo=REPO_NAME_4&theme=radical&hide_border=true"/>
+</a>
+
+<a href="https://github.com/malik-tanveer/REPO_NAME_5">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=malik-tanveer&repo=REPO_NAME_5&theme=radical&hide_border=true"/>
+</a>
+
+</div>
+
+---
+
+## 🏅 Holopin
+
+[![An image of @maliktanveer's Holopin badges](https://holopin.me/maliktanveer)](https://holopin.io/@maliktanveer)
+
+---
+
+## 🐍 Contribution Snake
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/malik-tanveer/malik-tanveer/github-contribution-grid-snake-dark.svg"/>
+</p>
+
+---
+
+## 👀 Profile Views
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=malik-tanveer&style=for-the-badge&color=blueviolet"/>
+
+</div>
+
+--- 
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="50" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/malik-tanveer" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" height="50" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:YOUR_EMAIL@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" height="50" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://YOUR-PORTFOLIO.com" target="_blank">
+    <img src="https://img.icons8.com/fluency/48/domain.png" height="50" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.kaggle.com/YOUR_USERNAME" target="_blank">
+    <img src="https://cdn.simpleicons.org/kaggle/20BEFF" height="50" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/YOUR_USERNAME" target="_blank">
+    <img src="https://cdn.simpleicons.org/x/ffffff" height="50" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://discord.com/users/YOUR_ID" target="_blank">
+    <img src="https://skillicons.dev/icons?i=discord" height="50" />
+  </a>
+</p>
+
+<p align="center">
+  💼 <b>Open to Work</b> • 🤝 <b>Open to Collaboration</b> • 🚀 <b>Open Source</b> • 💻 <b>Freelance</b>
+</p>
