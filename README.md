@@ -76,6 +76,7 @@ I'm also learning **Java** and **Android Development** while continuously improv
 
 ---
 
+
 # 📊 GitHub Analytics
 
 <p align="center">
@@ -95,11 +96,9 @@ I'm also learning **Java** and **Android Development** while continuously improv
 </p>
 
 <p align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=malik-tanveer&show_icons=true&theme=github_dark&hide_border=true"/>
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=malik-tanveer&layout=compact&theme=github_dark&hide_border=true"/>
-
+  <a href="https://github.com/malik-tanveer">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=malik-tanveer&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="Top Languages" />
+  </a>
 </p>
 
 <p align="center">
@@ -112,6 +111,12 @@ I'm also learning **Java** and **Android Development** while continuously improv
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=malik-tanveer&theme=github-dark&hide_border=true&radius=16"/>
 
+</p>
+
+<p align="center">
+  <a href="https://github.com/malik-tanveer">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=malik-tanveer&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="Top Languages" />
+  </a>
 </p>
 
 <p align="center">
