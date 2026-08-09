@@ -114,33 +114,7 @@ I'm also learning **Java** and **Android Development** while continuously improv
 </p>
 
 <p align="center">
-  <a href="https://github.com/malik-tanveer">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=malik-tanveer&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="Top Languages" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=malik-tanveer&theme=radical&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=4"/>
-</p>
-
----
-
-# 🏅 Holopin Badges
-
-<p align="center">
-
-[![An image of @maliktanveer's Holopin badges](https://holopin.me/maliktanveer)](https://holopin.io/@maliktanveer)
-
-</p>
-
----
-
-# Contribution Snake
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/malik-tanveer/malik-tanveer/main/github-contribution-grid-snake-dark.svg"/>
-
+  <img src="https://github-profile-trophy.vercel.app/?username=malik-tanveer&theme=radical&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=4" />
 </p>
 
 ---
