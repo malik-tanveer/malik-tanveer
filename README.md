@@ -95,20 +95,22 @@ I'm also learning **Java** and **Android Development** while continuously improv
 
 </p>
 
-<p align="center">
-  <a href="https://github.com/malik-tanveer">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=malik-tanveer&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="Top Languages" />
+
+<!-- Languages & Streak Stats -->
+<p align="center">  
+  <!-- Top Languages --> 
+  <a href="https://github.com/malik-tanveer/">
+    <img height="140em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=malik-tanveer&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="Top Languages" />
+    
+  </a>  <!-- GitHub Streak --> 
+  <a href="https://github.com/malik-tanveer/">
+    <img height="140em" src="https://streak-stats.demolab.com?user=malik-tanveer&theme=radical&hide_border=true" alt="Malik Tanveer's GitHub Streak" />
   </a>
 </p>
 
+
 <p align="center">
   <img src="https://trophy.ryglcloud.net/?username=malik-tanveer&theme=radical&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Malik Tanveer's GitHub Trophies" />
-</p>
-
-<p align="center">
-
-<img width="75%" src="https://streak-stats.demolab.com?user=malik-tanveer&theme=github-dark&hide_border=true"/>
-
 </p>
 
 
