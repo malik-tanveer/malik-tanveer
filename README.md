@@ -104,7 +104,7 @@ I'm also learning **Java** and **Android Development** while continuously improv
     
   </a>  <!-- GitHub Streak --> 
   <a href="https://github.com/malik-tanveer/">
-    <img height="140em" src="https://streak-stats.demolab.com?user=malik-tanveer&theme=radical&hide_border=true" alt="Malik Tanveer's GitHub Streak" />
+    <img height="140em" src="https://streak-stats.demolab.com/?user=malik-tanveer&theme=github-dark&hide_border=true" alt="Malik Tanveer's GitHub Streak" />
   </a>
 </p>
 
