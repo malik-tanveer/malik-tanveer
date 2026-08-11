@@ -102,19 +102,19 @@ I'm also learning **Java** and **Android Development** while continuously improv
 </p>
 
 <p align="center">
+  <img src="https://trophy.ryglcloud.net/?username=malik-tanveer&theme=radical&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Malik Tanveer's GitHub Trophies" />
+</p>
+
+<p align="center">
 
 <img width="75%" src="https://streak-stats.demolab.com?user=malik-tanveer&theme=github-dark&hide_border=true"/>
 
 </p>
 
-<p align="center">
 
+<p align="center">
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=malik-tanveer&theme=github-dark&hide_border=true&radius=16"/>
 
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=malik-tanveer&theme=radical&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=4" />
 </p>
 
 ---
