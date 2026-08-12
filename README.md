@@ -99,13 +99,13 @@ I'm also learning **Java** and **Android Development** while continuously improv
 <!-- Languages & Streak Stats -->
 <p align="center">  
   <!-- Top Languages --> 
-  <a href="https://github.com/malik-tanveer/">
-    <img height="140em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=malik-tanveer&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="Top Languages" />
+    <img height="200em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=malik-tanveer&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="Top Languages" />
     
-  </a>  <!-- GitHub Streak --> 
-  <a href="https://github.com/malik-tanveer/">
-    <img height="140em" src="https://streak-stats.demolab.com/?user=malik-tanveer&theme=github-dark&hide_border=true" alt="Malik Tanveer's GitHub Streak" />
-  </a>
+  <!-- GitHub Streak --> 
+ <a href="https://github.com/malik-tanveer/"> 
+    <img height="200em" src="https://streak-stats.demolab.com/?user=malik-tanveer&theme=github-dark&hide_border=true" alt="Malik Tanveer's GitHub Streak" />
+  </a>  
+  
 </p>
 
 
