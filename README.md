@@ -13,7 +13,6 @@ I'm a passionate **Full Stack MERN Developer** who enjoys building **modern, sca
 
 Currently, I'm expanding my knowledge in **AI & Data Science** while continuing to master modern web technologies and build real-world projects.
 
-[![Profile Views](https://komarev.com/ghpvc/?username=malik-tanveer\&style=for-the-badge\&color=0F2027)](https://github.com/malik-tanveer)
 [![GitHub Followers](https://img.shields.io/github/followers/malik-tanveer?label=Followers\&style=for-the-badge\&color=667eea)](https://github.com/malik-tanveer)
 [![GitHub Stars](https://img.shields.io/github/stars/malik-tanveer?label=Stars\&style=for-the-badge\&color=667eea)](https://github.com/malik-tanveer)
 
@@ -134,58 +133,6 @@ const malik = {
 </p>
 
 ---
-
-## 🚀 Featured Projects
-
-<p align="center">
-  <i>A selection of projects I've built while learning, experimenting, and growing as a developer.</i>
-</p>
-
-<br/>
-
-<table align="center">
-  <tr>
-    <th>🚀 Project</th>
-    <th>📝 Description</th>
-    <th>🛠️ Tech Stack</th>
-    <th>🔗 Links</th>
-  </tr>
-
-  <tr>
-    <td><b>E-Commerce Platform</b></td>
-    <td>Full-stack shopping application with payment integration</td>
-    <td>React • Node.js • MongoDB • Stripe</td>
-    <td><a href="https://github.com/malik-tanveer">GitHub</a> • <a href="#">Live</a></td>
-  </tr>
-
-  <tr>
-    <td><b>Task Management App</b></td>
-    <td>Real-time collaborative task management dashboard</td>
-    <td>React • Firebase • Tailwind</td>
-    <td><a href="https://github.com/malik-tanveer">GitHub</a> • <a href="#">Live</a> </td>
-  </tr>
-
-  <tr>
-    <td><b>Social Media Clone</b></td>
-    <td>Social platform with posts, comments, likes, and user interactions</td>
-    <td>MERN Stack</td>
-    <td><a href="https://github.com/malik-tanveer">GitHub</a> • <a href="#">Live</a></td>
-  </t>
-  
-  <tr>
-    <td><b>Portfolio Website</b></td>
-    <td>Personal developer portfolio showcasing projects and skills</td>
-    <td>React • Tailwind • Firebase</td>
-    <td><a href="https://github.com/malik-tanveer/portfolio">GitHub</a> • <a href="https://tanveer-49ddc.web.app/">Live</a></td>
-  </tr>
-</table>
-
-<br/>
-
-<p align="center">
-  <sub>🔗 GitHub repositories are available for each project. Live demos will be added when available.</sub>
-</p>
-
 ---
 
 
@@ -219,12 +166,6 @@ const malik = {
 </p>
 
 ---
-
-### 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=malik-tanveer&theme=github-dark&hide_border=true&radius=16&area=true" width="100%" alt="GitHub Contribution Activity"/>
-</p>
 
 ---
 
@@ -295,7 +236,6 @@ const malik = {
 
 Whether it's **web development**, **full-stack projects**, **AI & Data Science**, or an interesting collaboration — I'm always open to learning, building, and creating something meaningful.
 
-<img src="https://media.giphy.com/media/LnQjwuFamnje4OWdya/giphy.gif" width="60px" alt="Wave"/>
 
 **Feel free to connect. Let's build, learn, and grow together! 🚀**
 
@@ -304,14 +244,6 @@ Whether it's **web development**, **full-stack projects**, **AI & Data Science**
 <p>
   <img src="https://forthebadge.com/images/badges/built-with-love.svg" alt="Built with Love"/>
   <img src="https://forthebadge.com/images/badges/open-source.svg" alt="Open Source"/>
-</p>
-
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&amp;height=100&amp;section=footer&amp;color=0:0F2027,50:6A11CB,100:2575FC&amp;text=Keep%20Learning%20%26%20Keep%20Growing%20%F0%9F%9A%80&amp;fontSize=20&amp;fontColor=FFFFFF&amp;fontAlignY=65"
-    width="100%"
-    alt="Keep Learning and Keep Growing"
-  />
 </p>
 
 
