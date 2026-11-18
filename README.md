@@ -142,6 +142,7 @@ const malik = {
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=malik-tanveer&theme=github_dark" width="32%" alt="GitHub Stats"/>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=malik-tanveer&theme=github_dark" width="32%" alt="Most Used Language"/>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=malik-tanveer&theme=github_dark" width="32%" alt="Repositories Per Language"/>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=malik-tanveer&theme=radical&radius=10" alt="malik-tanveer Activity Graph" />
 </p>
 
 <p align="center">
