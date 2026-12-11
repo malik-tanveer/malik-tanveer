@@ -1,251 +1,211 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=blur&height=280&color=0:0F2027,50:6A11CB,100:2575FC&text=Malik%20Tanveer&fontSize=65&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20MERN%20Developer%20%7C%20AI%20Enthusiast%20%7C%20Data%20Science%20Learner&descSize=21&descColor=FFFFFF&descAlignY=62" width="100%" alt="Malik Tanveer"/>
+  <img src="https://capsule-render.vercel.app/api?type=blur&height=280&color=0:0F2027,50:6A11CB,100:2575FC&text=Malik%20Tanveer&fontSize=65&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20MERN%20Developer%20%7C%20AI%20and%20ML%20Enthusiast%20%7C%20Freelancer&descSize=21&descColor=FFFFFF&descAlignY=62" width="100%" alt="Malik Tanveer"/>
 </p>
-
-<div align="center">
-
-# 👋 Hi, I'm Malik Tanveer
-
-### Full Stack MERN Developer • AI Enthusiast • Data Science Learner
-
-
-I'm a passionate **Full Stack MERN Developer** who enjoys building **modern, scalable, and user-friendly web applications**.
-
-Currently, I'm expanding my knowledge in **AI & Data Science** while continuing to master modern web technologies and build real-world projects.
-
-[![GitHub Followers](https://img.shields.io/github/followers/malik-tanveer?label=Followers\&style=for-the-badge\&color=667eea)](https://github.com/malik-tanveer)
-[![GitHub Stars](https://img.shields.io/github/stars/malik-tanveer?label=Stars\&style=for-the-badge\&color=667eea)](https://github.com/malik-tanveer)
-
-</div>
-
----
-## 👨‍💻 About Me
 
 <p align="center">
-  <img 
-    align="right" 
-    alt="Coding GIF" 
-    width="280" 
-    src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"
-  />
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=720&lines=Building+modern+%26+scalable+web+apps+;MERN+Stack+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Learning+ML+%26+Deep+Learning+with+TensorFlow;Available+for+freelance+%26+collaborations" alt="Typing SVG"/>
+  </a>
 </p>
 
-I'm **Malik Tanveer**, a passionate **Full Stack MERN Developer** and **Software Engineering student** from Pakistan 🇵🇰.
+<p align="center">
+  <a href="https://tanveer-49ddc.web.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Now-7aa2f7?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1a1b27" alt="Portfolio"/></a>
+  <img src="https://img.shields.io/badge/Status-Available%20for%20Freelance-9ece6a?style=for-the-badge&labelColor=1a1b27" alt="Available"/>
+  <img src="https://komarev.com/ghpvc/?username=malik-tanveer&label=Profile%20Views&style=for-the-badge&labelColor=1a1b27&color=7dcfff" alt="Views"/>
+</p>
 
-I enjoy turning ideas into **modern, scalable, and user-friendly web applications**. My main focus is on the **MERN Stack**, where I work with React, Node.js, Express.js, MongoDB, and TypeScript to build complete full-stack solutions.
-
-Alongside web development, I'm currently expanding my knowledge in **Python, AI, Data Science, and Machine Learning**. I enjoy learning new technologies, working on real-world projects, and continuously improving my development and problem-solving skills.
+<p align="center">
+  <img src="https://img.shields.io/badge/11%2B-Projects-bb9af7?style=for-the-badge&labelColor=1a1b27" alt="Projects"/>
+  <img src="https://img.shields.io/badge/3%2B-Internships-7aa2f7?style=for-the-badge&labelColor=1a1b27" alt="Internships"/>
+  <img src="https://img.shields.io/badge/1%2B%20Years-Experience-7dcfff?style=for-the-badge&labelColor=1a1b27" alt="Experience"/>
+</p>
 
 <br/>
 
-```javascript
+
+## 👨‍💻 About Me
+
+<img align="right" alt="Coding" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+
+Hi! I'm **Malik Tanveer** a **Full-Stack Developer** and **AI & ML enthusiast** from **Karachi, Pakistan** 🇵🇰.
+
+I build **modern, responsive web applications** with the **MERN stack**, React, Next.js, Node.js, Express.js and MongoDB, and I'm learning **Machine Learning and Deep Learning** with Python, NumPy, Pandas, Scikit-learn and TensorFlow.
+
+I also build and deploy **interactive ML apps** using Streamlit, FastAPI and Gradio. My goal is simple: **combine full-stack development and AI to create practical, impactful solutions.**
+
+<br/>
+
+```js
 const malik = {
   name: "Malik Tanveer",
-  title: "Full Stack MERN Developer",
-  location: "Pakistan 🇵🇰",
+  role: "Full Stack MERN Developer & AI/ML Learner",
+  location: "Karachi, Pakistan 🇵🇰",
   education: "DAE - Software Technology",
+  status: "Available for freelance",
 
   currentlyDoing: [
-    "🔧 Building full stack web applications",
-    "🎨 Creating modern & responsive user interfaces",
-    "📚 Learning AI & Data Science",
-    "🚀 Exploring advanced MERN Stack concepts",
-    "💡 Building real-world projects"
+    "Building full-stack web applications",
+    "Crafting responsive UIs with GSAP & Three.js",
+    "Learning Machine Learning & Deep Learning",
+    "Deploying ML apps with Streamlit & FastAPI",
   ],
 
-  expertise: [
-    "MERN Stack",
-    "React",
-    "Node.js",
-    "Express.js",
-    "MongoDB",
-    "TypeScript"
-  ],
-
-  learning: [
-    "Python",
-    "Machine Learning",
-    "Data Science",
-    "Advanced Backend Systems"
-  ],
-
-  passionate: "Turning ideas into impactful digital experiences"
+  motto: "Build Smart. Ship Real Results. ",
 };
 ```
 
-
----
-# 💻 Tech Stack
-
-### 🌐 Frontend Development
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,vite,tailwind,bootstrap" alt="Frontend Technologies"/>
-</p>
-
-<p align="center">
-  <sub>HTML • CSS • JavaScript • TypeScript • React • Next.js • Vue • Vite • Tailwind CSS • Bootstrap</sub>
-</p>
-
----
-
-### ⚙️ Backend Development
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,php,python" alt="Backend Technologies"/>
-</p>
-
-<p align="center">
-  <sub>Node.js • Express.js • PHP • Python • REST APIs • Authentication • Middleware</sub>
-</p>
-
----
-
-### 🗄️ Database & Cloud
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,firebase,supabase" alt="Database & Cloud Technologies"/>
-</p>
-
-<p align="center">
-  <sub>MongoDB • MySQL • PostgreSQL • Firebase • Supabas</sub>
-</p>
-
----
-
-### 🤖 AI & Data Science
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python" alt="Python"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"/>
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=seaborn&logoColor=white" alt="Seaborn"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
-</p>
-
-<p align="center">
-  <sub>Python • NumPy • Pandas • Matplotlib • Seaborn • Scikit-learn • Streamlit</sub>
-</p>
-
----
----
+<br/>
 
 
-# 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=malik-tanveer&theme=github_dark" width="32%" alt="GitHub Stats"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=malik-tanveer&theme=github_dark" width="32%" alt="Most Used Language"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=malik-tanveer&theme=github_dark" width="32%" alt="Repositories Per Language"/>
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=malik-tanveer&theme=radical&radius=10" alt="malik-tanveer Activity Graph" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=malik-tanveer&theme=github_dark" width="100%" alt="GitHub Profile Details"/>
-</p>
-
----
-
-### 🔥 Languages & Streak
-
-<p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=malik-tanveer&langs_count=8&layout=compact&theme=github_dark&bg_color=0D1117&title_color=FFFFFF&text_color=FFFFFF&border_color=30363D&border_radius=10&hide_border=true" width="49%" alt="Top Languages"/>
-  <img src="https://streak-stats.demolab.com/?user=malik-tanveer&theme=github-dark&hide_border=true" width="49%" alt="GitHub Streak"/>
-</p>
-
----
-
-### 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=malik-tanveer&theme=github-dark&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" width="100%" alt="GitHub Trophies"/>
-</p>
-
----
-
----
-
-### 🟩 Contribution Calendar
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/0F2027/malik-tanveer" width="100%" alt="GitHub Contribution Calendar"/>
-</p>
-
-
----
-
-# 🌐 Connect With Me
-
-<p align="center">
-
-<a href="https://github.com/malik-tanveer">
-  <img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub"/>
-</a>
-&nbsp;&nbsp;
-
-<a href="https://www.linkedin.com/in/malik-tanveer-8bbaa13b2/">
-  <img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn"/>
-</a>
-&nbsp;&nbsp;
-
-<a href="mailto:mtanveerdev.33@gmail.com">
-  <img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Gmail"/>
-</a>
-&nbsp;&nbsp;
-
-<a href="https://tanveer-49ddc.web.app/">
-  <img src="https://img.icons8.com/fluency/48/domain.png" height="48" alt="Portfolio"/>
-</a>
-&nbsp;&nbsp;
-
-<a href="https://www.kaggle.com/tanveer2246">
-  <img src="https://cdn.simpleicons.org/kaggle/20BEFF" height="48" alt="Kaggle"/>
-</a>
-&nbsp;&nbsp;
-
-<a href="https://twitter.com/malik_tanveer">
-  <img src="https://cdn.simpleicons.org/x/FFFFFF" height="48" alt="X"/>
-</a>
-&nbsp;&nbsp;
-
-<a href="https://www.instagram.com/malik_tanveer.dev/">
-  <img src="https://cdn.simpleicons.org/instagram/E4405F" height="48" alt="Instagram"/>
-</a>
-&nbsp;&nbsp;
-
-<a href="https://www.facebook.com/malik.tanveer.dev/">
-  <img src="https://cdn.simpleicons.org/facebook/1877F2" height="48" alt="Facebook"/>
-</a>
-
-</p>
-
-<p align="center">
-  <b>Let's connect, collaborate, and build something amazing together! 🚀</b>
-</p>
-
-
----
+## 💻 Tech Stack
 
 <div align="center">
 
-## 🌟 Let's Build Something Amazing Together!
+### Frontend
 
-Whether it's **web development**, **full-stack projects**, **AI & Data Science**, or an interesting collaboration — I'm always open to learning, building, and creating something meaningful.
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,vite,tailwind,bootstrap,threejs,figma&theme=dark" alt="Frontend"/>
+<br/>
+<sub>GSAP • Framer Motion • AOS • Chart.js • Responsive Design</sub>
 
+### Backend & APIs
 
-**Feel free to connect. Let's build, learn, and grow together! 🚀**
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,python&theme=dark" alt="Backend"/>
+<br/>
+<sub>REST APIs • JWT Authentication • Socket.io • Middleware</sub>
+
+### Database & Cloud
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,supabase,vercel&theme=dark" alt="Database & Cloud"/>
+
+### AI & Machine Learning
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn"/>
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
+<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras"/>
+<br/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+<img src="https://img.shields.io/badge/Gradio-F97316?style=for-the-badge" alt="Gradio"/>
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+<img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
+<img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Colab"/>
+
+### 🛠️ Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,postman,figma&theme=dark" alt="Tools"/>
+
+</div>
 
 <br/>
 
-<p>
-  <img src="https://forthebadge.com/images/badges/built-with-love.svg" alt="Built with Love"/>
-  <img src="https://forthebadge.com/images/badges/open-source.svg" alt="Open Source"/>
-</p>
+<!-- ═══════════════ SERVICES ═══════════════ -->
+## 🎯 What I Do
 
+<div align="center">
+
+| Frontend Development | Backend & APIs | Database Integration |
+|:---:|:---:|:---:|
+| React • Next.js<br/>Fast, animated, responsive UIs | Node.js • Express • FastAPI<br/>Secure REST APIs with JWT | MongoDB • MySQL • Firebase<br/>Data modeling & CRUD |
+
+| Full Stack Development | UI/UX & Design | ML & AI |
+|:---:|:---:|:---:|
+| MERN • SaaS • E-commerce • Dashboards | Figma • Tailwind • GSAP animations | Scikit-learn • TensorFlow • Streamlit |
 
 </div>
+
+<br/>
+
+## Featured Projects
+
+> See live demos and more on my **[portfolio](https://tanveer-49ddc.web.app/)**
+
+| Project | Description | Tech |
+|:---|:---|:---|
+| 💸 **Expense Tracker** | Track expenses, manage budgets and visualize spending | `React` `TypeScript` `Firebase` `Chart.js` |
+| 💼 **Freelance Manager** | Manage projects, clients and payments from one dashboard | `React` `TypeScript` `Firebase` `Firestore` |
+| 🍎 **Fruit & Veg Classification** | CNN image classifier deployed as an interactive app | `Python` `TensorFlow` `CNN` `Streamlit` |
+| 🪙 **CryptoView** | Live crypto prices and market trends dashboard | `React` `JavaScript` `Tailwind` `CoinGecko API` |
+| 🌦️ **Weather App** | Weather search with a light/dark theme toggle | `React` `TypeScript` `Tailwind` `Vite` |
+| 📖 **MT Quran** | Read Surahs, explore Paras and check prayer times | `React` `TypeScript` `Tailwind` `Quran API` |
+| 🎬 **Movie App** | Discover and search movies and dramas | `React` `TypeScript` `Tailwind` `TMDB API` ||
+| 🏢 **Apartment Website** | Luxury apartment site with floor plans & booking | `React` `Tailwind` `AOS` `EmailJS` |
+| 📈 **SVM Classification** | Support Vector Machine classification study | `Python` `Scikit-learn` `Pandas` |
+
+<br/>
+
+## 💼 Experience
+
+| Period | Role | Company | Highlights |
+|:---|:---|:---|:---|
+| **Jun 2026 – Sep 2026** | MERN Stack Developer Intern | **EZITECH** (Remote) | React.js UIs, Node/Express backend, MongoDB, REST APIs, reusable components |
+| **Aug 2025 – Oct 2025** | Frontend Developer Intern | **Aykays Digital Agency** | React, TypeScript, Firebase, Tailwind; deployed on Vercel |
+| **Jan 2025 – Feb 2025** | Frontend Developer Intern | **Skytech** | Built an apartment website and an e-commerce platform in a team |
+| **Mar 2025 – Present** | Full Stack & Frontend Developer | **Self Projects** | MT-Mart (React + Express + Tailwind), Next.js, Vue.js, Three.js |
+
+<br/>
+
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=malik-tanveer&theme=tokyonight" width="32%" alt="GitHub Stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=malik-tanveer&theme=tokyonight" width="32%" alt="Most Used Language"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=malik-tanveer&theme=tokyonight" width="32%" alt="Repos Per Language"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=malik-tanveer&theme=tokyonight" width="100%" alt="Profile Details"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=malik-tanveer&theme=tokyo-night&bg_color=1a1b27&color=7aa2f7&line=bb9af7&point=ffffff&area=true&area_color=7aa2f7&hide_border=true&radius=10" width="100%" alt="Activity Graph"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=malik-tanveer&langs_count=8&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" width="49%" alt="Top Languages"/>
+  <img src="https://streak-stats.demolab.com/?user=malik-tanveer&theme=tokyonight&hide_border=true&border_radius=10" width="49%" alt="GitHub Streak"/>
+</p>
+
+<p align="center">
+  <img src="https://trophy.ryglcloud.net/?username=malik-tanveer&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" width="100%" alt="GitHub Trophies"/>
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/7aa2f7/malik-tanveer" width="100%" alt="Contribution Calendar"/>
+</p>
+
+<br/>
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/malik-tanveer"><img src="https://skillicons.dev/icons?i=github" height="46" alt="GitHub"/></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/malik-tanveer-8bbaa13b2/"><img src="https://skillicons.dev/icons?i=linkedin" height="46" alt="LinkedIn"/></a>&nbsp;&nbsp;
+  <a href="mailto:mtanveerdev.33@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="46" alt="Gmail"/></a>&nbsp;&nbsp;
+  <a href="https://tanveer-49ddc.web.app/"><img src="https://img.icons8.com/fluency/48/domain.png" height="46" alt="Portfolio"/></a>&nbsp;&nbsp;
+  <a href="https://www.kaggle.com/tanveer2246"><img src="https://cdn.simpleicons.org/kaggle/20BEFF" height="46" alt="Kaggle"/></a>&nbsp;&nbsp;
+  <a href="https://twitter.com/malik_tanveer"><img src="https://cdn.simpleicons.org/x/FFFFFF" height="46" alt="X"/></a>&nbsp;&nbsp;
+  <a href="https://www.instagram.com/malik_tanveer.dev/"><img src="https://cdn.simpleicons.org/instagram/E4405F" height="46" alt="Instagram"/></a>&nbsp;&nbsp;
+  <a href="https://www.facebook.com/malik.tanveer.dev/"><img src="https://cdn.simpleicons.org/facebook/1877F2" height="46" alt="Facebook"/></a>
+</p>
+
+<div align="center">
+
+### 🌟 Got a project in mind?
+
+I'm **available for freelance projects & collaborations**, from full-stack web apps to AI-powered solutions.<br/>
+📧 **[mtanveerdev.33@gmail.com](mailto:mtanveerdev.33@gmail.com)** • 🌍 **[tanveer-49ddc.web.app](https://tanveer-49ddc.web.app/)**
+
+**Let's build something great together! 🚀**
+
+<img src="https://forthebadge.com/images/badges/built-with-love.svg" alt="Built with Love"/>
+<img src="https://forthebadge.com/images/badges/open-source.svg" alt="Open Source"/>
+
+</div>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=160&color=0:0F2027,50:6A11CB,100:2575FC&section=footer&text=Malik%20Tanveer&fontSize=28&fontColor=FFFFFF&fontAlignY=65" width="100%" alt="Footer"/>
+</p>
