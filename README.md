@@ -165,8 +165,16 @@ const malik = {
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=malik-tanveer&langs_count=8&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" width="49%" alt="Top Languages"/>
-  <img src="https://streak-stats.demolab.com/?user=malik-tanveer&theme=tokyonight&hide_border=true&border_radius=10" width="49%" alt="GitHub Streak"/>
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=malik-tanveer&layout=compact&langs_count=7&theme=tokyonight&hide_border=true"
+    width="30%"
+    alt="Top Languages"
+  />
+  <img
+    src="https://streak-stats.demolab.com/?user=malik-tanveer&theme=tokyonight&hide_border=true&border_radius=10"
+    width="48%"
+    alt="GitHub Streak"
+  />
 </p>
 
 <p align="center">
@@ -209,3 +217,4 @@ I'm **available for freelance projects & collaborations**, from full-stack web a
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=160&color=0:0F2027,50:6A11CB,100:2575FC&section=footer&text=Malik%20Tanveer&fontSize=28&fontColor=FFFFFF&fontAlignY=65" width="100%" alt="Footer"/>
 </p>
+
